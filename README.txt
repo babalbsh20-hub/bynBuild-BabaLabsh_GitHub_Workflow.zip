@@ -1,0 +1,1 @@
+ملف إعداد بناء تطبيق بابا لبش\n\nالمحتوى: .github/workflows/build.yml فقط.\nهذا ليس مشروع Flutter كاملاً؛ يلزم وجود pubspec.yaml ومجلد lib وفيه main.dart وباقي ملفات التطبيق في جذر المستودع قبل تشغيل البناء.\nارفع محتويات المجلد إلى مستودع GitHub مع الحفاظ على المسار .github/workflows/build.yml.\n
